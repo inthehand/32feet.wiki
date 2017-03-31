@@ -1,0 +1,1 @@
+{rss:url=http://www.peterfoot.net/SyndicationService.asmx/GetRss}
