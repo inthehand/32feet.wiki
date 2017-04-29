@@ -1,7 +1,7 @@
 # 32feet.NET - User's Guide / Tutorial / Examples
-Version 3.5, June 2012
+Version 3.7, April 2017
 
-[Class Library reference documentation](Class Library reference documentation)(http___inthehand.com_library_32feet_)
+[Class Library documentation](http://inthehand.github.io)
 
 ## Introduction
 
