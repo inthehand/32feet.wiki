@@ -2,7 +2,7 @@
 
 The library can be used simply from PowerShell. The only 'trick' is knowing how to reference the assembly in the first place, and that's accomplished using PowerShell's **Add-Type** cmdlet. Thus:
 
-    **Add-Type -path ".\some path\InTheHand.Net.Personal.dll"**
+    Add-Type -path ".\some path\InTheHand.Net.Personal.dll"
 
 Some examples
 
