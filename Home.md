@@ -53,7 +53,7 @@ For device discovery see the section under [#General Bluetooth Data Connections]
 	* [Server-side](Server-side)
 		* [One Active Server](One-Active-Server)
 	* [Brecham.Obex](Brecham.Obex)
-* [General Bluetooth Data Connections (RFCOMM)](General-Bluetooth-Data-Connections)<a name=General Bluetooth Data Connections"></a>
+* [General Bluetooth Data Connections (RFCOMM)](General-Bluetooth-Data-Connections)<a name="General Bluetooth Data Connections"></a>
 	* [Discovery](Discovery)
 		* [Asynchronous Device Discovery](Asynchronous-Device-Discovery)
 	* [DeviceName and Discovery](DeviceName-and-Discovery)
