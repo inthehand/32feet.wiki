@@ -41,7 +41,7 @@ So it seems the best plan is not to use GetDefaultCommConfig() for the MSFT port
 ## Microsoft stack on Windows CE/Mobile
 On CE/WM there is no WMI, so one has to resort to inspecting the Registry directly.  For instance:
 
-{{
+```cs
 using (var portsK = Registry.LocalMachine.OpenSubKey(
           @"Software\Microsoft\Bluetooth\Serial\Ports", false)) {
    if (portsK == null) {
@@ -65,4 +65,4 @@ using (var portsK = Registry.LocalMachine.OpenSubKey(
       }
    }//for
 }
-}}
+```
