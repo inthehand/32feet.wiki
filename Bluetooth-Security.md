@@ -32,11 +32,13 @@ The PairRequest function will initiate a pairing.  To respond to/complete SSP pa
 ## Version changes in SetPin
 Historically we’ve had some changes over different versions in these two classes (for the MSFT support):
 
-|| BluetoothClient||v2.4||Widcomm	||v2.3||v2.2||
+| BluetoothClient|v2.4|Widcomm	|v2.3|v2.2|
+|---|---|---|---|---|
 |Pin property|n/a|n/a|n/a|✔|
 |SetPin(string pin)|✔|kind-of… |✔— when connected ✘— when not (NRE)|✘| 
 |SetPin(BluetoothAddress device, string pin)|✔|✘|✔|✔ — CE/WM ✘ — Win32|
 
-||BluetoothListener||v2.4||Widcomm||v2.3||v2.2||
+|BluetoothListener|v2.4|Widcomm|v2.3|v2.2|
+|---|---|---|---|---|
 |SetPin(string pin)|✘|✘|✘ (NullRefEx)|✘|
 |SetPin(BluetoothAddress device, string pin)	|✔|✘|✔|✘|
