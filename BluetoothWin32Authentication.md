@@ -8,7 +8,9 @@ This class is generally used in a mode where a user supplied callback will be ca
 (For traditional pairing (with a PIN code), it can _also_ be used in a mode where an instance can be created specifying both the _one_ device that is being connected to and the PIN string to use it will respond to that single device; it is used by BluetoothClient that way to support its {{Pin}} property.)
 
 To confirm the pairing the callback method should do the following:
-|| AuthenticationMethod etc || Action ||
+
+| AuthenticationMethod etc | Action |
+|---|------|
 | _Legacy_ | Then the pairing is using old-style PIN support, so the **Pin** property should be set |
 | _NumericComparison_ | Then the **Confirm** propery needs to be set, but……  |
 | • If _NumericComparison_ **and** _JustWorksNumericComparison_ | • Then the user _should_ be asked to confirm the pairing with a simple Yes/No. |
