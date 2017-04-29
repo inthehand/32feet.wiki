@@ -9,10 +9,12 @@ Note that RFCOMM/SPP only allows one connection from a remote device to each ser
 ## Win32 + Microsoft Bluetooth stack
 On Win32, to create a Bluetooth virtual serial port one can use **BluetoothDeviceInfo.SetServiceState**, passing in service class **SerialPort**.  Unfortunately the name of the COM port created is not returned — that’s because the native API does not tell!  One way to find the name of the port created is to call the System.IO.Ports.SerialPort.GetPortNames method before and after the SetServiceState call and see which name is new.
 
-{{BluetoothAddress addr = ...  // e.g. BluetoothAddress.Parse("002233445566");
+```cs
+BluetoothAddress addr = ...  // e.g. BluetoothAddress.Parse("002233445566");
 BluetoothDeviceInfo device = new BluetoothDeviceInfo(addr);  // Or from discovery etc
 bool state = true;
-device.SetServiceState(BluetoothService.SerialPort, state, true);}}
+device.SetServiceState(BluetoothService.SerialPort, state, true);
+```
 
 ## Windows Mobile/CE + Microsoft Bluetooth stack
 On Windows Mobile, two methods to create a port exist in the library, the first is class **BluetoothSerialPort**, this creates a connection immediately but the underlying API it uses is rather unreliable, and it seems not to work at all on various device types.  The second is **BluetoothDeviceInfo.SetServiceState** as for Win32, this manually configures the necessary Registry settings and is reliable but might require a reboot before the port becomes available, and again the name of the new port is not returned.
