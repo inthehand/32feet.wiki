@@ -10,7 +10,7 @@ Due to the various restrictions above **ObexWebRequest** and **ObexListener** ar
 
 To check if BlueSoleil support is being loaded, check whether BluetoothRadio.PrimaryRadio or AllRadios returns a radio and whether its SoftwareManufacturer is a enum value of IvtBlueSoleil.
 
-See my full test notes in the repository e.g. at [https://32feet.svn.codeplex.com/svn/InTheHand.Net.Personal/InTheHand.Net.Personal/Net.Bluetooth.BlueSoleil/32feet%20BlueSoleil%20Test.html](https://32feet.svn.codeplex.com/svn/InTheHand.Net.Personal/InTheHand.Net.Personal/Net.Bluetooth.BlueSoleil/32feet%20BlueSoleil%20Test.html)  It contain information on what error codes are produced in various cases in BluetoothClient.Connect for instance.
+See my full test notes in the repository e.g. at [32feet BlueSoleil Test.html](https://github.com/inthehand/32feet/raw/master/InTheHand.Net.Personal/Net.Bluetooth.BlueSoleil/32feet%20BlueSoleil%20Test.html)  It contain information on what error codes are produced in various cases in BluetoothClient.Connect for instance.
 
 Please let me have any feedback.
 
