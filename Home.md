@@ -8,7 +8,7 @@ Version 3.7, April 2017
 There are generally five ways an application might want to use Bluetooth:
 
 **1. Make a direct data connection**
-Where the program connects directly to a Bluetooth RFCOMM service, and sends and receives the raw data for that connection.  See section [General Bluetooth Data Connections](#user-content-General-Bluetooth-Data-Connections) below.  The **BluetoothClient** provides the **Stream** to read and write on -- there is no need to use virtual COM ports and the System.IO.Ports.SerialPort class.  The server side function can also be provided.  Our recommendation is that only if you are setting up the connection for a separate program that uses COM ports do you need to use virtual COM ports, see 1b.
+Where the program connects directly to a Bluetooth RFCOMM service, and sends and receives the raw data for that connection.  See section [General Bluetooth Data Connections](#user-content-general-bluetooth-data-connections) below.  The **BluetoothClient** provides the **Stream** to read and write on -- there is no need to use virtual COM ports and the System.IO.Ports.SerialPort class.  The server side function can also be provided.  Our recommendation is that only if you are setting up the connection for a separate program that uses COM ports do you need to use virtual COM ports, see 1b.
 
 **1b. Virtual Serial Port**
 If however you have a separate third-party application that needs to use a virtual COM port then it is not quite so simple and direct.  See [Bluetooth Serial Ports](Bluetooth-Serial-Ports).
