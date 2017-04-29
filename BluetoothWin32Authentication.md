@@ -19,7 +19,8 @@ To confirm the pairing the callback method should do the following:
 | → | It seems that _**Passkey**_ is "please input the passkey as displayed on the other device", and _**PasskeyNotification**_ is "here's the passkey to type on the remote device, confirm that" |
 | _PasskeyNotification_ | Then the user need to be shown the _NumberOrPasskey_ value which needs to be typed on the remote device, and the **Confirm** propery needs to be set |
 | _Passkey_ | Presumably set **ResponseNumberOrPasskey** as well as **Confirm** -- this is untested |
-There are other properties on the **BluetoothWin32AuthentionEventArgs** for instance **CallbackWithResult** and **PreviousNativeErrorCode**.  The reference documentation for this class is at [http://docs.32feet.net/html/T_InTheHand_Net_Bluetooth_BluetoothWin32Authentication.htm](http://docs.32feet.net/html/T_InTheHand_Net_Bluetooth_BluetoothWin32Authentication.htm)
+
+There are other properties on the **BluetoothWin32AuthentionEventArgs** for instance **CallbackWithResult** and **PreviousNativeErrorCode**.  The reference documentation for this class is at [BluetoothWin32Authentication](https://inthehand.github.io/html/T_InTheHand_Net_Bluetooth_BluetoothWin32Authentication.htm)
 
 If you simply want to allow the pairing to go ahead when to SSP devices are connecting then handling the callback and setting **e.Confirm=True** will be enough -- but that is a little insecure...
 
