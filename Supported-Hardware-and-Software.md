@@ -4,9 +4,9 @@ The library is supported both in a version for desktop Windows, and a version fo
 
 On both platforms we have long standing support for the [Microsoft](Microsoft) stack, the [Broadcom/Widcomm](Broadcom) stack, the [BlueSoleil](BlueSoleil) stack, and also for the Stonesteet One [Bluetopia](Stonestreet-One-Bluetopia) stack.  We also have support for the BlueZ stack on Linux on the Mono CLI, see [BlueZ on Linux](BlueZ-on-Linux).  Finally, we haven't so far been able to get Toshiba to provide us the information needed to support their stack.
 
-On **Windows Phone 7** there are no APIs for Bluetooth so we can't provide support there currently. **Windows Phone 8** does have some support.
+On **Windows Phone 7** there are no APIs for Bluetooth so we can't provide support there. **Windows Phone 8** does have some support.
 
-On **Windows 8** 32feet.NET is supported for traditional desktop applications but cannot be used within _Metro_ applications.  See more at [Windows Metro](Windows-Metro).
+On **Windows 8** and later 32feet.NET is supported for traditional desktop applications but cannot be used within _Windows Store_ applications.  See more at [Windows Store Apps](Windows-Store-Apps).
 
 On a device where there is no Bluetooth hardware connected or a non-supported stack is present the library will obviously not function.  Opening a **BluetoothClient**/-**Listener** will fail with an exception and getting the list of local radios (**BluetoothRadio.AllRadios**) will return a zero length array, and getting the primary radio (**BluetoothRadio.PrimaryRadio**) will return **null**/Nothing, thus code like the following will fail with a NullReferenceException.
 
@@ -31,7 +31,7 @@ Finally note that each of these stacks support only one attached radio.  For ins
 Also note that we need to attempt to load each Bluetooth stack one-by-one (Microsoft, Widcomm, BlueSoleil etc).  For each that is not installed an error will occur and the library handle each exception and try the next stack.  If you are using a debugger and it is configured to stop at every exception then it'll break during that process (within BluetoothFactory).  Just hit F5 or do Debug->Continue to continue until the start-up process is complete.  (On Win32 I often run my app, and only attach the debugger after library start-up to avoid this phase).
 
 * [Microsoft](Microsoft)
-	* [Windows Metro](Windows-Metro)
+	* [Windows Store Apps](Windows-Store-Apps)
 	* [Switching any dongle to the Microsoft stack](Switching-any-dongle-to-the-Microsoft-stack)
 * [Broadcom/Widcomm](Broadcom)
 * [BlueSoleil](BlueSoleil)
