@@ -6,7 +6,7 @@ Creating a record is relatively simple; however the format of the records is rel
 
 A simple example is:
 
-{code:c#}
+```cs
 ServiceRecordBuilder bldr = new ServiceRecordBuilder();
 bldr.AddServiceClass(BluetoothService.SerialPort);
 bldr.ServiceName = "Alan's SPP service";
@@ -16,11 +16,11 @@ bldr.AddCustomAttribute(new ServiceAttribute(0x8001,
    ServiceElement.CreateNumericalServiceElement(ElementType.UInt16, 0xFEDC)));
 //
 ServiceRecord record = bldr.ServiceRecord;
-{code:c#}
+```
 
 And an example of a standard Bluetooth service is:
 
-{code:c#}
+```cs
 ServiceRecordBuilder bldr = new ServiceRecordBuilder();
 bldr.AddServiceClass(BluetoothService.Headset);
 bldr.AddServiceClass(BluetoothService.GenericAudio);
@@ -30,7 +30,7 @@ bldr.AddCustomAttribute(new ServiceAttribute(
     new ServiceElement(ElementType.Boolean, true))); 
 //
 ServiceRecord record = bldr.ServiceRecord;
-{code:c#}
+```
 
 From the class docs:
 : The service’s Class Id can be set with the **AddServiceClass(Guid)**/**AddServiceClass(UInt16)**/etc methods, the protocol stack set with the **ProtocolType** property (default RFCOMM), and the Service Name set with the **ServiceName** property. Other properties and methods exist for controlling the more advanced attributes. 
