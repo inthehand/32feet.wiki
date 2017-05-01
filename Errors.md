@@ -6,7 +6,8 @@ This error code is stored in the **SocketErrorCode** Property of **SocketExcepti
 
 In summary on MSFT+Win32 the common error codes are:
 
-|| Code || .NET Name || Winsock Name || Description (English) || Reason ||
+| Code | .NET Name | Winsock Name | Description (English) | Reason |
+|-----!|-----------|--------------|-----------------------|--------|
 | 10048 | AddressAlreadyInUse | WSAEADDRINUSE | "Only one usage of each socket address (protocol/network address/port) is normally permitted" |Already a connection to the RFCOMM port/channel |
 | 10049 | AddressNotAvailable | WSAEADDRNOTAVAIL | "The requested address is not valid in its context." | No Service with given Service Class Id is running on the remote device |
 | 10060 | TimedOut | WSAETIMEDOUT |  | No Device with given Address is in-range/answering |
@@ -17,7 +18,8 @@ Note that the error can sometimes be different from expected, for instance on co
 On the other stacks (Broadcom/Widcomm, BlueSoleil and Bluetopia stacks etc) Winsock isn’t used but instead we have to talk to a custom API, and we thus create the error IOException/SocketException instances ourself. We aim to use same error codes as the Microsoft stack on Win32 (as opposed to the WCE/WM error codes). However there isn’t always a good correspondence between the errors reported by the Microsoft stack and the other stacks, for instance the Widcomm stack reports the same error for every variety of the RFCOMM connect operation failing and connection closing.  See the particular stack documents for more information -- for example the matching is good on the Bluetopia stack and most error cases use the expected error code.
 
 For the stacks where we manually do the SDP lookup we can identify what is wrong. For instance:
-|| Text code || Meaning || Error code matches above ||
+| Text code | Meaning | Error code matches above |
+|-----------|---------|--------------------------|
 | PortLookup_Zero | There are no SDP records matching the specified Service Class Id. | Yes |
 | PortLookup_NoneRfcomm | There was one or more SDP records, but none of them were accessible via RFCOMM (i.e. thus probably use L2CAP only). | Yes |
 
