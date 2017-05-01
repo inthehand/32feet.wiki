@@ -5,7 +5,7 @@ The BluetoothListener class provides for RFCOMM server-side connections.
 Bluetooth applications/services are identified and registered by UUID (Universally Unique Id), a 128-bit value that is represented by the System.Guid class in .NET.  If one is creating a new service then a new UUID should be created at design time and entered into the two applications’ source code, a new value can be created either by calling Guid.NewValue or using the guidgen.exe Windows SDK program — in Visual Studio access it with menu item Tools, “Create GUID”.
 One would thus use code like the following.
 
-{code:vb.net}
+```visualbasic
 Class MyConsts
   Shared ReadOnly MyServiceUuid As Guid _
     = New Guid("{00112233-4455-6677-8899-aabbccddeeff}")
@@ -30,8 +30,9 @@ End Class
   conn As New BluetoothClient = lsnr.AcceptBluetoothClient()
   peerStream As Stream = conn.GetStream()
   ...
-{code:vb.net}
-{code:c#}
+```
+
+```cs
 class MyConsts
 {
     static readonly Guid MyServiceUuid
@@ -57,7 +58,7 @@ class MyConsts
     conn = lsnr.AcceptBluetoothClient();
     peerStream = conn.GetStream();
     ...
-{code:c#}
+```
 
 One can also pass the BluetoothListener a Service Name (v2.4), or a custom Service Record (Service Discovery Protocol record), and/or set Class of Service bit(s). To create a custom Service Record use ServiceRecordBuilder, see the SDP sections in the index and [Creating Records](Creating-Records).
 
