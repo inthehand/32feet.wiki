@@ -2,7 +2,7 @@
 
 There are cases where the service identifies itself not by a unique Service Class Id but by a particular Service Name.  In these cases one should query the service records on the remote device, find which contains the expected Service Name, and use the RFCOMM channel (port) number from the record in the BluetoothEndPoint passed to Connect.  For example:
 
-{code:vb.net}
+```visualbasic
 Dim expectedSvcName As String = "FooBar"
 Dim addrS As String = "001122334455"
 Dim commonClass As Guid = BluetoothService.SerialPort ' e.g
@@ -36,4 +36,4 @@ Dim rep As New BluetoothEndPoint(addr, BluetoothService.Empty, port)
 Dim cli As New BluetoothClient()
 cli.Connect(rep)
 ... ...
-{code:vb.net}
+```
