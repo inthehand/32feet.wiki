@@ -27,7 +27,7 @@ Where the program connects directly to a Bluetooth L2CAP service, and sends and 
 **5. Check whether a particular device is in range**
 The best way to do this is to attempt to open a connection to a service on the device and see if it succeeds.  One service that is always present is SDP so do a fake SDP query, see section [#Testing if a device is in range](#user-content-testing-if-a-device-is-in-range) below.  If a device comes into range but neither it nor the local device attempt a connection nor are running discovery, then neither will know they are in range.
 
-As noted there, we have support for most of those currently.  See [http://www.alanjmcf.me.uk/comms/bluetooth/Bluetooth Profiles and 32feet.NET.html](http://www.alanjmcf.me.uk/comms/bluetooth/Bluetooth Profiles and 32feet.NET.html) for information on what services use which method.
+As noted there, we have support for most of those currently.  See [Bluetooth Profiles and 32feet.NET.html](http://www.alanjmcf.me.uk/comms/bluetooth/Bluetooth%20Profiles%20and%2032feet.NET.html) for information on what services use which method.
 
 For device discovery see the section under [#General Bluetooth Data Connections](#user-content-general-bluetooth-data-connections) below.
 
