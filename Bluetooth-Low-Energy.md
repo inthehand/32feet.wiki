@@ -11,5 +11,5 @@ Bluetooth Low Energy is supported on Windows 8.1 and later, iOS, macOS, tvOS, An
 The current version of Windows 10 is the Creators Update and this supports Bluetooth LE with support for acting as a GATT Server, and discovering and interacting with unpaired devices.
 
 * [Intro to Bluetooth LE Explorer - Part 1 of 3](https://channel9.msdn.com/Events/Build/2017/P4177)
-* [Unpaired Bluetooth LE Device Connectivity ](https://channel9.msdn.com/Events/Build/2017/P4178)
-* [Bluetooth GATT Server](https://channel9.msdn.com/Events/Build/2017/P4179)
+* [Unpaired Bluetooth LE Device Connectivity - Part 2 of 3](https://channel9.msdn.com/Events/Build/2017/P4178)
+* [Bluetooth GATT Server - Part 3 of 3](https://channel9.msdn.com/Events/Build/2017/P4179)
