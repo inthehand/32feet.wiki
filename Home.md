@@ -35,7 +35,7 @@ For device discovery see the section under [#General Bluetooth Data Connections]
 * [Supported Hardware and Software](Supported-Hardware-and-Software)
 	* [Microsoft](Microsoft)
 		* [Windows Store Apps](Windows-Store-Apps)
-		* [Windows Phone 8](Windows-Phone-8)	
+		* [Windows Phone 8](Windows-Phone-8)
                 * [Stack Identification](Stack-Identification) (preliminary)
 	        * [Switching any dongle to the Microsoft stack](Switching-any-dongle-to-the-Microsoft-stack)
 	        * [Broadcom/Widcomm](Broadcom)
