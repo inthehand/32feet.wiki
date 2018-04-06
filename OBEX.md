@@ -3,27 +3,27 @@
 If you want to transfer a file or other object using the standard service as used by Windows’ Wireless Link / Bluetooth File Transfer Wizard, Palm’s Beam, Nokia’s Send via Infrared, then use the OBEX protocol.  On the client-side one uses class **ObexWebRequest**.
 
 For Bluetooth one can use code like the following to send a file: (Note a failure is signalled by an exception). 
-{code:vb.net}
+```vbnet
 Dim addr As BluetoothAddress = BluetoothAddress.Parse("002233445566")
 Dim path As String = "HelloWorld.txt"
-'
+
 Dim req As New ObexWebRequest(addr, path)
 req.ReadFile("Hello World.txt")
 Dim rsp As ObexWebResponse = CType(req.GetResponse(),ObexWebResponse)
 Console.WriteLine("Response Code: {0} (0x{0:X})", rsp.StatusCode)
-{code:vb.net}
-{code:c#}
+```
+```csharp
 BluetoothAddress addr = BluetoothAddress.Parse("002233445566");
 String path = "HelloWorld.txt";
-//
+
 var req = new ObexWebRequest(addr, path);
 req.ReadFile("Hello World.txt");
 ObexWebResponse rsp = (ObexWebResponse)req.GetResponse();
 Console.WriteLine("Response Code: {0} (0x{0:X})", rsp.StatusCode);
-{code:c#}
+```
 
 That constructor is only available in current repository code (it is not in 3.2) and also isn't available for other transports (TCP/IP, IrDA) so one has to create a Uri to provide the scheme, address, and path parameters. Thus use code like the following to send a file.
-{code:vb.net}
+```vbnet
 ' The host part of the URI is the device address, e.g. IrDAAddress.ToString(),
 ' and the file part is the OBEX object name.
 Dim addr As BluetoothAddress = ...
@@ -34,10 +34,10 @@ Dim req As New ObexWebRequest(uri)
 req.ReadFile("Hello World.txt")
 Dim rsp As ObexWebResponse = CType(req.GetResponse(),ObexWebResponse)
 Console.WriteLine("Response Code: {0} (0x{0:X})", rsp.StatusCode)
-{code:vb.net}
+```
 
 Or, to send locally generated content use something like the following.
-{code:vb.net}
+```vbnet
 ' The host part of the URI is the device address, e.g. IrDAAddress.ToString(),
 ' and the file part is the OBEX object name.
 Dim addr As String = "112233445566"
@@ -57,7 +57,7 @@ Using content As Stream = req.GetRequestStream()
 End Using
 Dim rsp As ObexWebResponse = CType(req.GetResponse(),ObexWebResponse) 
 Console.WriteLine("Response Code: {0} (0x{0:X})", rsp.StatusCode)
-{code:vb.net}
+```
 
 See also the ObexPushApplication and ObexPushVB sample programs.
 
