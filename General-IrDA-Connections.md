@@ -1,16 +1,16 @@
 The IrDA classes (**IrDAClient**, **IrDAListener**, etc) are quite similar to the Bluetooth ones.  In IrDA, a service / application is identified by a textual Service Name.  One can thus use code like the following.
 
 This sample automatically chooses the (hopefully) single device in range.
-{code:vb.net}
+```vbnet
 Dim cli As New IrDAClient("MyCustomServiceName") 'Or "OBEX", "IrDA:IrCOMM" etc
 ...
-{code:vb.net}
+```
 Server side.
-{code:vb.net}
+```vbnet
 Dim lsnr As New IrDAListener("MyCustomServiceName")
 lsnr.Start()
 ...
-{code:vb.net}
+```
 The **DiscoverDevices** method is present on **IrDAClient** too, but there is no equivalent to the SelectBluetoothDeviceDialog for IrDA currently.
 
 The two connection modes IrCOMM and IrLMP (aka IrLPT) can be set by socket option.  See the _IrDAServiceClient_ samples or the samples on Alan’s website [http://www.alanjmcf.me.uk/](http://www.alanjmcf.me.uk/)
