@@ -28,7 +28,7 @@ If you want to initiate this pairing process then call BluetoothSecurity.PairReq
 
 ## Examples
 If one wants to respond to PIN requests for one device with a known PIN then use the simple form which is initialized with an address and PIN. 
-```cs
+```csharp
 BluetoothWin32Authentication authenticator
     = new BluetoothWin32Authentication(remoteEP.Address, m_pin);
 // when the peer is expected to require pairing, perhaps do some work.
@@ -36,7 +36,7 @@ authenticator.Dispose();
 ```
 If one wants to see the PIN request, perhaps to be able to check the type of the peer by its address then use the form here which requests callbacks.   (Note that this code assumes that 'Legacy' PIN-based pairing is being used; setting the Pin property will presumably have no effect if the authentication method being used is one of the v2.1 SSP forms).
 
-```visualbasic
+```vbnet
    Using pairer As New BluetoothWin32Authentication(AddressOf HandlerWithSsp ) ' or AddressOf Win32AuthCallbackHandler
        Console.WriteLine("Hit Return to stop authenticating")
        Console.ReadLine()
@@ -63,7 +63,7 @@ Sub Win32AuthCallbackHandler(ByVal sender As Object, ByVal e As InTheHand.Net.Bl
 End Sub
 ```
 
-```visualbasic
+```vbnet
 ' untested!
 Sub HandlerWithSsp(ByVal sender As Object, ByVal e As InTheHand.Net.Bluetooth.BluetoothWin32AuthenticationEventArgs)
     If e.AuthenticationMethod = BluetoothAuthenticationMethod.Legacy Then
