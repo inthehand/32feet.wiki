@@ -1,7 +1,7 @@
 # Discovery
 To discover and select the peer device at runtime, one can either discover the devices and select one in code, or display the UI device selection dialog.  One would use code like the following, respectively.
 
-``vbnet
+```vbnet
 Dim cli As New BluetoothClient
 Dim peers() As BluetoothDeviceInfo = cli.DiscoverDevices()
 Dim device As BluetoothDeviceInfo = ... select one of peer()...
