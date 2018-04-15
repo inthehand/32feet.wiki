@@ -5,6 +5,8 @@ The [IOBluetooth](https://developer.apple.com/documentation/iobluetooth) framewo
 * Hands-free devices
 * Object-Exchange
 
+Our IOBluetooth binding library excludes APIs which exist in the framework but which were deprecated in OSX 10.7 because this is the minimum required version for Xamarin Mac.
+
 [IOBluetoothUI](https://developer.apple.com/documentation/iobluetoothui) is a related framework which supports UI elements for device/service discovery, pairing and Object Exchange.
 
 macOS uses CoreBluetooth for Bluetooth LE and this API is shared with iOS.
