@@ -1,0 +1,1 @@
+Initiates an OBEX object-push request to a specified device and with one or more filenames to send.
