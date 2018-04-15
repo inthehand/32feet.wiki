@@ -1,0 +1,1 @@
+Initiates pairing via user selection of a device. Has the same service UUID filtering as the device selector. Returns a collection of devices which were successfully paired.
