@@ -1,0 +1,1 @@
+Allows selection of a device and a specific service to connect to. As with device selector you can filter devices with an array of allowed service UUIDs.
