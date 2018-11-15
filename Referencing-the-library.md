@@ -9,6 +9,7 @@ Two versions of the library are provided, one for use with: desktop (Win32) CLR 
 
 Like the classes in the standard network library, the library classes in 32feet.NET are in a number of namespaces.  One or more Imports/using directives will thus be required.  For example:
 
-{{Imports InTheHand.Net // e.g. BluetoothAddress, BluetoothEndPoint etc
+``` Imports InTheHand.Net // e.g. BluetoothAddress, BluetoothEndPoint etc
 Imports InTheHand.Net.Sockets // e.g. BluetoothDeviceInfo, BluetoothClient, BluetoothListener
-Imports InTheHand.Net.Bluetooth // e.g. BluetoothService, BluetoothRadio}}
+Imports InTheHand.Net.Bluetooth // e.g. BluetoothService, BluetoothRadio
+```
