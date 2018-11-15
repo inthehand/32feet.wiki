@@ -1,8 +1,9 @@
 
-|| ||Microsoft | ||Microsoft | ||Broadcom / Widcomm ||Broadcom / Widcomm ||BlueSoleil ||BlueZ ||Bluetopia||Android||
-|| ||Win32||When read afresh??||WM/WinCE||When read afresh??||Win32||WM/WinCE||Win32||Linux||WinCE||Android||
-||Support|y|-|y|-|y|y|y|y|in-progress||
-||+Radio+|
+|a|Microsoft Win32|When read afresh?|Microsoft WinCE|When read afresh?|Broadcom Win32|Broadcom WinCE|BlueSoleil Win32|BlueZ Linux|Bluetopia WinCE|Android|
+|-|-----|-----------------|--------|-----------------|-----|--------|-----|-----|-----|-------|
+|Support|y|-|y|-|y|y|y|y|in-progress|
+|-|
+|+Radio+|
 | |y|-|y|-|y|y|y|y|y|
 ||Address|y (i)|n|y (i)|n -- once|y (i)|y (i)|y (i)|y|y (i)|y|
 ||Name|y|n|y|y|y (i)|y (i)|y (i)|y|y (i)|y|Many should afresh!|
@@ -68,9 +69,10 @@
 ## Connect errors
 See also [Errors](Errors).
 
-||Action||MSFT{"+"}Win32||MSFT{"+"}WM||Widcomm({"+"}Win32)||Bluetopia||
-||No Service with given Class Id |10049 AddressNotAvailable | n 10061 |y|y 10049 ({"PortLookup_Zero"}) |
-||No Device with given Address - to ClassId |10060 TimedOut @ 6seconds | n 10061|n 10092 @ 12 seconds (DISCO={"CONNECT_ERR"})|y 10038 @ 6seconds |
-||No Device with given Address - to Port |10060 TimedOut @ 6seconds | n 10053 |n 10061 @ 6seconds ({"PortCONNECT_ERR"})|y 10060 @ 6seconds ({"PortCONNECT_ERR"}) "0x1=ConnectionTimeout" |
-||Service doesn't have RFCOMM pdl |10064 HostDown | n 10053 |y|y 10064 ({"PortLookup_NoneRfcomm"}) |
-||Already a connection to the RFCOMM port/channel |10048 AddressAlreadyInUse | n 10061|n 10092 ({"PORT_RETURN_CODE=UNKNOWN_ERROR=0x1; OpenClient"})|y 10048 (-70 = {"RFCOMM_UNABLE_TO_ADD_CONNECTION"}) | 
+|Action|MSFT+Win32|MSFT+WM|Widcomm(+Win32)|Bluetopia|
+|------|----------|-------|---------------|---------|
+|No Service with given Class Id |10049 AddressNotAvailable | n 10061 |y|y 10049 ({"PortLookup_Zero"}) |
+|No Device with given Address - to ClassId |10060 TimedOut @ 6seconds | n 10061|n 10092 @ 12 seconds (DISCO={"CONNECT_ERR"})|y 10038 @ 6seconds |
+|No Device with given Address - to Port |10060 TimedOut @ 6seconds | n 10053 |n 10061 @ 6seconds ({"PortCONNECT_ERR"})|y 10060 @ 6seconds ({"PortCONNECT_ERR"}) "0x1=ConnectionTimeout" |
+|Service doesn't have RFCOMM pdl |10064 HostDown | n 10053 |y|y 10064 ({"PortLookup_NoneRfcomm"}) |
+|Already a connection to the RFCOMM port/channel |10048 AddressAlreadyInUse | n 10061|n 10092 ({"PORT_RETURN_CODE=UNKNOWN_ERROR=0x1; OpenClient"})|y 10048 (-70 = {"RFCOMM_UNABLE_TO_ADD_CONNECTION"}) | 
