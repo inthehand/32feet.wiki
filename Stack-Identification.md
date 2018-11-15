@@ -1,6 +1,6 @@
 We will use two ways to identify which Bluetooth stack is installed on (desktop) Windows.  Firstly how the stack's Control Panel appears, and secondly how the components appear in Device Manager.
 
-: To visually identify which stack is installed see [http://www.peterfoot.net/VisuallyIdentifyYourBluetoothStack.aspx](http://www.peterfoot.net/VisuallyIdentifyYourBluetoothStack.aspx), [http://32feetnetdev.wordpress.com/2011/02/03/how-stacks-show-radio-version/](http://32feetnetdev.wordpress.com/2011/02/03/how-stacks-show-radio-version/) and [http://www.bluecove.org/bluecove-examples/bluetooth-stack.html](http://www.bluecove.org/bluecove-examples/bluetooth-stack.html)
+: To visually identify which stack is installed see [https://peterfoot.net/2005/01/20/visually-identify-your-bluetooth-stack/](https://peterfoot.net/2005/01/20/visually-identify-your-bluetooth-stack/), [http://32feetnetdev.wordpress.com/2011/02/03/how-stacks-show-radio-version/](http://32feetnetdev.wordpress.com/2011/02/03/how-stacks-show-radio-version/) and [http://www.bluecove.org/bluecove-examples/bluetooth-stack.html](http://www.bluecove.org/bluecove-examples/bluetooth-stack.html)
 
 ## Microsoft
 In Device Manager the parent node is named **Bluetooth Radios**.
