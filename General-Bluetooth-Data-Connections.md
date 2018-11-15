@@ -2,7 +2,7 @@
 
 For RFCOMM connections, the library includes the **BluetoothClient**, **BluetoothAddress**, **BluetoothEndPoint**, and **BluetoothListener** classes.  So, to connect to an RFCOMM/SPP service on a particular peer device, use code like the following.  This creates a sockets-like connection which is accessed through a .NET [System.IO.Stream](msdn.microsoft.com/library/system.io.stream) for read and write.  It does _not_ create a virtual COM port, see [Bluetooth Serial Ports](Bluetooth-Serial-Ports) for that case.
 
-{code:vb.net}
+```vbnet
 Class MyConsts
   Shared ReadOnly MyServiceUuid As Guid _
     = New Guid("{00112233-4455-6677-8899-aabbccddeeff}")
@@ -29,8 +29,9 @@ e.g.
    Else
       Console.WriteLine("Recevied {0} bytes", readLen)
    End If
-{code:vb.net}
-{code:c#}
+```
+
+```csharp
 class MyConsts
 {
     static readonly Guid MyServiceUuid
@@ -58,7 +59,7 @@ e.g.
     } else {
         Console.WriteLine("Recevied {0} bytes", readLen);
     }
-{code:c#}
+```
 The Service Class Id should be changed to suit the service you are connecting too, e.g. your custom UUID/Guid, **BluetoothService.ObexObjectPush**, **BluetoothService.PhonebookAccessPse**, etc.  (Do _**not**_ use **BluetoothService.RFCommProtocol** that is pointless, BluetoothClient **always** uses RFCOMM).
 
 A connection can also be made to a particular Port number (RFCOMM Channel number) by setting the port in the **BluetoothEndPoint**.  There are also cases where the service identifies itself not by a unique Service Class Id but by a particular Service Name, for instance when a device has multiple virtual serial port services then the correct one can be identified by its name.  In that case see the [Connect by Service Name](Connect-by-Service-Name) section in the [SDP](SDP) chapter.
