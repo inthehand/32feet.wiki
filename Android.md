@@ -29,10 +29,10 @@ We've used only functions from Android API Level 10, i.e. GINGERBREAD_MR1. We lo
 [http://developer.android.com/guide/topics/manifest/uses-sdk-element.html#ApiLevels](http://developer.android.com/guide/topics/manifest/uses-sdk-element.html#ApiLevels)
 {anchor:todo}
 ### To Do
-# DONE. ~~Support Device Discovery. So change AndroidBthClient to be a subclass of CommonDiscoveryBluetoothClient, create and register an Android BroadcastReceiver in AndroidBthInquiry which calls back whenever a device-found event occurs. That will provide support for both in-range and live discovery.~~
-# DONE ~~Check what Finalizers are required. Listener, and BluetoothClient/Stream.~~
-# Provide socket errors. Currently we'll just pass any Mono-Android exceptions.
-# Add Android to [Feature support table](Feature-support-table) page.
+* DONE. ~~Support Device Discovery. So change AndroidBthClient to be a subclass of CommonDiscoveryBluetoothClient, create and register an Android BroadcastReceiver in AndroidBthInquiry which calls back whenever a device-found event occurs. That will provide support for both in-range and live discovery.~~
+* DONE ~~Check what Finalizers are required. Listener, and BluetoothClient/Stream.~~
+* Provide socket errors. Currently we'll just pass any Mono-Android exceptions.
+* Add Android to [Feature support table](Feature-support-table) page.
 
 # Compiling
 
