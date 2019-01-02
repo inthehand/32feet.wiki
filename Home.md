@@ -1,7 +1,8 @@
 # 32feet.NET - User's Guide / Tutorial / Examples
 Version 3.7, April 2017
 
-[Class Library documentation](http://inthehand.github.io)
+* [Class Library documentation](http://inthehand.github.io)
+* [Old Home Page](Legacy-Home)
 
 ## Introduction
 
