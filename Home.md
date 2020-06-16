@@ -40,10 +40,12 @@ Object Exchange allows an app to send or retrieve files using a standard protoco
 
 | Feature          | Windows | Android | iOS | tvOS | watchOS | macOS | Linux | Tizen |
 |------------------|---------|---------|-----|------|---------|-------|-------|-------|
-| RFComm Client    | Yes     | Yes     |     |      |         | Yes   | Yes   |       |
+| RFComm Client    | Yes     | Yes     | Yes* |      |         | Yes   | Yes   |       |
 | RFComm Server    | Yes     | Yes     |     |      |         |       | Yes   |       |
 | Discovery        | Yes     | Yes     |     |      |         | Yes   | Yes   |       |
 | Discovery Picker | Yes     | Yes     | Yes |      |         | Yes   |       |       |
 | Gatt Client      | Yes     | Yes     | Yes | Yes  | Yes     | Yes   |       |       |
 | Gatt Server      | Yes     | Yes     | Yes | Yes  |         | Yes   |       |       |
 | Obex Client      | Yes     |         |     |      |         |       |       |       |
+
+* iOS only supports devices which are designed to Apple's Made for iOS (MFI) specficiation. Currently you can only connect to the first exported service name on the peripheral. Therefore you can use the BluetoothClient to connect to a single function device like a thermal printer but not any arbitrary service running on a device or another platform.
