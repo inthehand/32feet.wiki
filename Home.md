@@ -4,7 +4,7 @@ Version 4.0, January 2019
 * [Class Library documentation](http://inthehand.github.io)
 * [Old Home Page](Legacy-Home)
 
-## Bluetooth Classic (RFComm)
+## Bluetooth Classic (BR/EDR)
 
 ### Discovery
 
@@ -12,7 +12,7 @@ Discovery of classic Bluetooth devices can be done either programmatically where
 
 ### Client
 
-RFComm connections are exposed programmatically as Sockets and will be familiar to any developer who has worked with other network communications.
+RFComm connections are exposed programmatically as Sockets and will be familiar to any developer who has worked with other network communications. You can create your own profile and define your own data structures or use one of the RFComm based Bluetooth classic profiles.
 
 ### Server
 
@@ -26,26 +26,31 @@ Separate from the Serial Port Profile for Bluetooth, which defines a serial styl
 
 Bluetooth Low Energy consists of one or more services which then have one or more Characteristics which expose a particular value or logic set of values for the remote device. Each Characteristic may support Read/Write/Notify functionality. Rather than maintaining an open connection with a remote device you can monitor these change notifications.
 
+## Bluetooth Mesh
+
+There is currently no intrinsic support for Bluetooth Mesh but you communicate with a mesh using the proxy Mesh Service over Gatt (Bluetooth LE).
+
 ## Profile/Service Implementations
 
 Some specific higher-level profiles may be exposed with specific APIs for simplicity.
 
 ### Object Exchange (Obex)
 
-Object Exchange allows an app to send or retrieve files using a standard protocol that is supported by a number of standard Bluetooth devices such as Printers, Cameras etc.
+Object Exchange allows an app to send or retrieve files using a standard protocol that is supported by a number of standard Bluetooth devices such as Printers, Cameras etc. The OBEX protocol is a highly compact format inspired by FTP and runs over an RFComm connection.
 
 ## Platforms
 
 32feet.NET supports a number of different platforms and exposes the same .NET API. Not all functionality is available to all platforms and you much check that particular features are supported to avoid exceptions at runtime.
 
-| Feature          | Windows | Android | iOS | tvOS | watchOS | macOS | Linux | Tizen |
-|------------------|---------|---------|-----|------|---------|-------|-------|-------|
+| Feature          | Windows | Android | iOS  | tvOS | watchOS | macOS | Linux | Tizen |
+|------------------|---------|---------|------|------|---------|-------|-------|-------|
 | RFComm Client    | Yes     | Yes     | Yes* |      |         | Yes   | Yes   |       |
-| RFComm Server    | Yes     | Yes     |     |      |         |       | Yes   |       |
-| Discovery        | Yes     | Yes     |     |      |         | Yes   | Yes   |       |
-| Discovery Picker | Yes     | Yes     | Yes |      |         | Yes   |       |       |
-| Gatt Client      | Yes     | Yes     | Yes | Yes  | Yes     | Yes   |       |       |
-| Gatt Server      | Yes     | Yes     | Yes | Yes  |         | Yes   |       |       |
-| Obex Client      | Yes     |         |     |      |         |       |       |       |
+| RFComm Server    | Yes     | Yes     |      |      |         |       | Yes   |       |
+| Discovery        | Yes     | Yes     |      |      |         | Yes   | Yes   |       |
+| Discovery Picker | Yes     | Yes     | Yes* |      |         | Yes   |       |       |
+| Gatt Client      | Yes     | Yes     | Yes  | Yes  | Yes     | Yes   |       |       |
+| Gatt Server      | Yes     | Yes     | Yes  | Yes  |         | Yes   |       |       |
+| Obex Client      | Yes     |         |      |      |         |       |       |       |
+| Obex Server      |         |         |      |      |         |       |       |       |
 
-* iOS only supports devices which are designed to Apple's Made for iOS (MFI) specficiation. Currently you can only connect to the first exported service name on the peripheral. Therefore you can use the BluetoothClient to connect to a single function device like a thermal printer but not any arbitrary service running on a device or another platform.
+* iOS only supports Bluetooth Classic devices which are designed to Apple's Made for iOS (MFI) specification. Currently you can only connect to the first exported service name on the peripheral. Therefore you can use the BluetoothClient to connect to a single function device like a thermal printer but not any arbitrary service running on a device or another platform.
