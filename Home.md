@@ -52,5 +52,7 @@ Object Exchange allows an app to send or retrieve files using a standard protoco
 | Gatt Server      | Yes     | Yes     | Yes  | Yes  |         | Yes   |       |       |
 | Obex Client      | Yes     |         |      |      |         |       |       |       |
 | Obex Server      |         |         |      |      |         |       |       |       |
+| IrDA Client      | Yes     |         |      |      |         |       |       |       |
+| IrDA Server      | Yes     |         |      |      |         |       |       |       |
 
 * iOS only supports Bluetooth Classic devices which are designed to Apple's Made for iOS (MFI) specification. Currently you can only connect to the first exported service name on the peripheral. Therefore you can use the BluetoothClient to connect to a single function device like a thermal printer but not any arbitrary service running on a device or another platform.
