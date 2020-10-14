@@ -42,17 +42,18 @@ Object Exchange allows an app to send or retrieve files using a standard protoco
 
 32feet.NET supports a number of different platforms and exposes the same .NET API. Not all functionality is available to all platforms and you much check that particular features are supported to avoid exceptions at runtime.
 
-| Feature          | Windows | Android | iOS  | tvOS | watchOS | macOS | Linux | Tizen |
-|------------------|---------|---------|------|------|---------|-------|-------|-------|
-| RFComm Client    | Yes     | Yes     | Yes* |      |         | Yes   | Yes   |       |
-| RFComm Server    | Yes     | Yes     |      |      |         |       | Yes   |       |
-| Discovery        | Yes     | Yes     |      |      |         | Yes   | Yes   |       |
-| Discovery Picker | Yes     | Yes     | Yes* |      |         | Yes   |       |       |
-| Gatt Client      | Yes     | Yes     | Yes  | Yes  | Yes     | Yes   |       |       |
-| Gatt Server      | Yes     | Yes     | Yes  | Yes  |         | Yes   |       |       |
-| Obex Client      | Yes     |         |      |      |         |       |       |       |
-| Obex Server      |         |         |      |      |         |       |       |       |
-| IrDA Client      | Yes     |         |      |      |         |       |       |       |
-| IrDA Server      | Yes     |         |      |      |         |       |       |       |
+| Feature             | Windows | Android | iOS     | tvOS | watchOS | macOS   | Linux   | Tizen |
+|---------------------|---------|---------|---------|------|---------|---------|---------|-------|
+| RFComm Client       | Yes     | Yes     | Yes*    |      |         | Planned | Planned |       |
+| RFComm Server       | Yes     | Yes     |         |      |         |         | Planned |       |
+| Discovery           | Yes     | Yes     |         |      |         | Planned | Planned |       |
+| Discovery Picker    | Yes     | Yes     | Yes*    |      |         | Planned |         |       |
+| Bluetooth LE Picker | Yes     | Yes     | Yes     |      |         |         |         |       |
+| Gatt Client         | Yes     | Yes     | Yes     | Yes  | Yes     | Yes     |         |       |
+| Gatt Server         | Planned | Planned | Planned |      |         | Planned |         |       |
+| Obex Client         | Yes     |         |         |      |         | Planned |         |       |
+| Obex Server         |         |         |         |      |         |         |         |       |
+| IrDA Client         | Yes     |         |         |      |         |         |         |       |
+| IrDA Server         | Yes     |         |         |      |         |         |         |       |
 
 * iOS only supports Bluetooth Classic devices which are designed to Apple's Made for iOS (MFI) specification. Currently you can only connect to the first exported service name on the peripheral. Therefore you can use the BluetoothClient to connect to a single function device like a thermal printer but not any arbitrary service running on a device or another platform.
