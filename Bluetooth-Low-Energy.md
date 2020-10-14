@@ -4,11 +4,19 @@ Low Energy uses the Generic Attribute Profile to support a hierarchy of Read/Wri
 
 ## Platforms
 
-Bluetooth Low Energy is supported on Windows 8.1 and later, iOS, macOS, tvOS, Android, Tizen and other platforms. Capabilities vary depending on OS and version. 32feet does not currently support Bluetooth LE.
+Bluetooth Low Energy is supported on Windows 8.1 and later, iOS, macOS, tvOS, Android, Tizen and other platforms. Capabilities vary depending on OS and version. 32feet has a pre-release library for Bluetooth LE - InTheHand.BluetoothLE.
+
+### Android
+
+Add the <uses-permission android:name="android.permission.BLUETOOTH" /> to your AndroidManifest. If you want to allow discovery or pairing in the app use <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" /> too.
+
+### iOS
+
+You must add a display prompt for "NSBluetoothPeripheralUsageDescription" to your info.plist. On the latest iOS versions also use "NSBluetoothAlwaysUsageDescription" to use Bluetooth LE for foreground or background use.
 
 ### Windows
 
-The current version of Windows 10 is the Creators Update and this supports Bluetooth LE with support for acting as a GATT Server, and discovering and interacting with unpaired devices.
+The current version of Windows 10 is the Creators Update and this supports Bluetooth LE with support for acting as a GATT Server, and discovering and interacting with unpaired devices. You must declare the "bluetooth" capability to use any Bluetooth LE functionality in your application.
 
 * [Intro to Bluetooth LE Explorer - Part 1 of 3](https://channel9.msdn.com/Events/Build/2017/P4177)
 * [Unpaired Bluetooth LE Device Connectivity - Part 2 of 3](https://channel9.msdn.com/Events/Build/2017/P4178)
