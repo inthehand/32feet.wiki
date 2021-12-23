@@ -1,5 +1,5 @@
 # 32feet.NET - User's Guide / Tutorial / Examples
-Version 4.0, January 2019
+Version 4.0, December 2021
 
 * [Class Library documentation](http://inthehand.github.io)
 * [Old Home Page](Legacy-Home)
@@ -28,11 +28,11 @@ Bluetooth Low Energy consists of one or more services which then have one or mor
 
 ### Bluetooth Mesh
 
-There is currently no intrinsic support for Bluetooth Mesh but you can communicate with a mesh using the proxy Mesh Service over Gatt (Bluetooth LE).
+There is currently no intrinsic support for Bluetooth Mesh but you can communicate with a mesh using the proxy [Mesh Service over Gatt](https://www.bluetooth.com/specifications/specs/mesh-profile-1-0-1/).
 
 ### Profile/Service Implementations
 
-Some specific higher-level profiles may be exposed with specific APIs for simplicity.
+Some specific higher-level profiles may be exposed with specific APIs for simplicity. Bluetooth SIG defined profiles are documented on the [Bluetooth website](https://www.bluetooth.com/specifications/specs/). Some third-party profiles are [documented here](https://github.com/opengatt/registry)
 
 ## IrDA
 
