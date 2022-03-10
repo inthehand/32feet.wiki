@@ -13,9 +13,10 @@ Add
     <uses-permission android:name="android.permission.BLUETOOTH" />
 ``
 to your AndroidManifest. If you want to allow discovery in the app use
-``
+```
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
-``
+```
 too. You'll need to request location permission from the user via:-
 ```
     RequestPermissions(new string[] { Manifest.Permission.AccessCoarseLocation, Manifest.Permission.BluetoothAdmin }, 1);       
