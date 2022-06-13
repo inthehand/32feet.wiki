@@ -73,3 +73,6 @@ Use Xamarin.Essentials and the Permissions class. See the [Xamarin Essentials do
 ### .NET MAUI
 
 Similarly .NET MAUI contains an infrastructure for permissions, but this must be extended for Bluetooth. See the [.NET MAUI Permissions documentation](https://docs.microsoft.com/en-us/dotnet/maui/platform-integration/appmodel/permissions) for more details.
+
+An example implementation for Android which supports the different requirements across multiple Android versions can be found here
+[MAUI Bluetooth Permissions.Android.cs](https://gist.github.com/salarcode/da8ad2b993e67c602db88a62259d0456)
