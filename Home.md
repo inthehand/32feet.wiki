@@ -46,6 +46,8 @@ Object Exchange allows an app to send or retrieve files using a standard protoco
 
 32feet.NET supports a number of different platforms and exposes the same .NET API. Not all functionality is available to all platforms and you much check that particular features are supported to avoid exceptions at runtime.
 
+Platforms which use a sandbox may require permissions to be defined in the app manifest and or requested at runtime. Read more about [Permissions](Permissions).
+
 | Feature             | Windows | Android | iOS     | tvOS | watchOS | macOS   | Linux   | Tizen |
 |---------------------|---------|---------|---------|------|---------|---------|---------|-------|
 | RFComm Client       | Yes     | Yes     | Yes*    |      |         | Planned | Planned |       |
