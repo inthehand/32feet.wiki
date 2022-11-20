@@ -3,6 +3,7 @@
 * [Automation IO](https://www.bluetooth.com/specifications/specs/automation-io-service-1-0/)
 * [Battery](https://www.bluetooth.com/specifications/specs/battery-service-1-0/)
 * [Device Information](https://www.bluetooth.com/specifications/specs/device-information-service-1-1/)
+* [Mesh Profile](https://www.bluetooth.com/specifications/specs/mesh-profile-1-0-1/)
 
 The full up-to-date list can be found on the [Bluetooth SIG Website](https://www.bluetooth.com/specifications/specs/)
 
