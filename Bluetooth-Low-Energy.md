@@ -4,7 +4,7 @@ Low Energy uses the Generic Attribute Profile to support a hierarchy of Read/Wri
 
 ## Platforms
 
-Bluetooth Low Energy is supported on Windows 8.1 and later, iOS, macOS, tvOS, Android, Tizen and other platforms. Capabilities vary depending on OS and version. 32feet has a pre-release library for Bluetooth LE - InTheHand.BluetoothLE.
+Bluetooth Low Energy is supported on Windows 8.1 and later, iOS, macOS, tvOS, Android, Tizen and other platforms. Capabilities vary depending on OS and version. 32feet has a library for Bluetooth LE - InTheHand.BluetoothLE.
 
 ### Android
 
