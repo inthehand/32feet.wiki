@@ -24,15 +24,15 @@ Separate from the Serial Port Profile for Bluetooth, which defines a serial styl
 
 ## [Bluetooth Low Energy](Bluetooth-Low-Energy) (Gatt)
 
-Bluetooth Low Energy consists of one or more services which then have one or more Characteristics which expose a particular value or logic set of values for the remote device. Each Characteristic may support Read/Write/Notify functionality. Rather than maintaining an open connection with a remote device you can monitor these change notifications.
+Bluetooth Low Energy consists of one or more services which then have one or more Characteristics which expose a particular value or logical set of values for the remote device. Each Characteristic may support Read/Write/Notify functionality. Rather than maintaining an open connection with a remote device you can monitor these change notifications.
 
 ### Bluetooth Mesh
 
 There is currently no intrinsic support for Bluetooth Mesh but you can communicate with a mesh using the proxy [Mesh Service over Gatt](https://www.bluetooth.com/specifications/specs/mesh-profile-1-0-1/).
 
-### Profile/Service Implementations
+### Other Services
 
-Some specific higher-level profiles may be exposed with specific APIs for simplicity. Bluetooth SIG defined profiles are documented on the [Bluetooth website](https://www.bluetooth.com/specifications/specs/). Some third-party profiles are [documented here](https://github.com/opengatt/registry)
+See a more detailed list of [[Bluetooth LE Services]].
 
 ## IrDA
 
