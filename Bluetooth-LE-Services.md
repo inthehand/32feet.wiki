@@ -1,7 +1,13 @@
 # Standard Bluetooth SIG Services
 * [Alert Notification](https://www.bluetooth.com/specifications/specs/alert-notification-service-1-0/)
+* [Asset Tracking](https://www.bluetooth.com/specifications/specs/asset-tracking-profile-1-0/)
+* [Audio Input Control](https://www.bluetooth.com/specifications/specs/audio-input-control-service-1-0/)
+* [Audio Stream Control](https://www.bluetooth.com/specifications/specs/audio-stream-control-service/)
+* [Authorization Control](https://www.bluetooth.com/specifications/specs/authorization-control-service-1-0/)
 * [Automation IO](https://www.bluetooth.com/specifications/specs/automation-io-service-1-0/)
 * [Battery](https://www.bluetooth.com/specifications/specs/battery-service-1-0/)
+* [Binary Sensor](https://www.bluetooth.com/specifications/specs/binary-sensor-service-1-0/)
+* [Blood Pressure](https://www.bluetooth.com/specifications/specs/blood-pressure-service-1-1-1/)
 * [Current Time](https://www.bluetooth.com/specifications/specs/current-time-service-1-1/)
 * [Device Information](https://www.bluetooth.com/specifications/specs/device-information-service-1-1/)
 * [Glucose](https://www.bluetooth.com/specifications/specs/glucose-service-1-0-1/)
