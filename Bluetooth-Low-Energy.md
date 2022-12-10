@@ -11,3 +11,4 @@ Bluetooth Low Energy is supported on Windows 8.1 and later, iOS, macOS, tvOS, An
 * [Intro to Bluetooth LE Explorer - Part 1 of 3](https://channel9.msdn.com/Events/Build/2017/P4177)
 * [Unpaired Bluetooth LE Device Connectivity - Part 2 of 3](https://channel9.msdn.com/Events/Build/2017/P4178)
 * [Bluetooth GATT Server - Part 3 of 3](https://channel9.msdn.com/Events/Build/2017/P4179)
+* [[The Windows API throws generic exceptions with numeric error codes|Windows Bluetooth Low Energy Error Codes]]
