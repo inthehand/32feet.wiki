@@ -22,6 +22,7 @@ The full up-to-date list can be found on the [Bluetooth SIG Website](https://www
 * [Apple Media Service](https://developer.apple.com/library/archive/documentation/CoreBluetooth/Reference/AppleMediaService_Reference/Introduction/Introduction.html)
 * [Exposure Notification](https://blog.google/documents/70/Exposure_Notification_-_Bluetooth_Specification_v1.2.2.pdf/)
 * [Lego Bluetooth Hub](https://github.com/LEGO/lego-ble-wireless-protocol-docs)
+* [Nordic UART Service](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/libraries/bluetooth_services/services/nus.html)
 
 # Other Third-party Services
 A collection of other third-party service specifications is available at the [OpenGATT Registry](https://github.com/opengatt/registry).
