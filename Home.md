@@ -1,5 +1,5 @@
 # 32feet.NET - User's Guide / Tutorial / Examples
-Version 4.0, December 2021
+Version 4.0.34, January 2023
 
 * [Class Library documentation](http://inthehand.github.io)
 * [Old Home Page](Legacy-Home)
