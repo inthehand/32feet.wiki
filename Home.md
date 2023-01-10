@@ -44,7 +44,7 @@ Object Exchange allows an app to send or retrieve files using a standard protoco
 
 ## Samples
 
-Samples are migrating to [their own repository here](https://github.com/inthehand/32feet-samples). Additional samples can be found in the [samples folder](https://github.com/inthehand/32feet/tree/main/Samples).
+Samples are migrating to [their own repository here](https://github.com/inthehand/32feet-samples). Additional samples can be found in the [samples folder](https://github.com/inthehand/32feet/tree/main/Samples). There is a very useful [example project for Unity developers](https://github.com/jcs090218/32feet.Unity.Example) created by Jen-Chieh Shen.
 
 ## Platforms
 
