@@ -42,6 +42,10 @@ See a more detailed list of [[Bluetooth LE Services]].
 
 Object Exchange allows an app to send or retrieve files using a standard protocol that is supported by a number of standard Bluetooth devices such as Printers, Cameras etc. The OBEX protocol is a highly compact format inspired by FTP. **InTheHand.Net.Obex** supports object exchange over Bluetooth RfComm, IrDA and TCP/IP.
 
+## Samples
+
+Samples are migrating to [their own repository here](https://github.com/inthehand/32feet-samples). Additional samples can be found in the [samples folder](https://github.com/inthehand/32feet/tree/main/Samples).
+
 ## Platforms
 
 32feet.NET supports a number of different platforms and exposes the same .NET API. Not all functionality is available to all platforms and you much check that particular features are supported to avoid exceptions at runtime.
@@ -62,4 +66,4 @@ Platforms which use a sandbox may require permissions to be defined in the app m
 | IrDA Client         | Yes     |         |         |      |         |         |         |       |
 | IrDA Server         | Yes     |         |         |      |         |         |         |       |
 
-* iOS only supports Bluetooth Classic devices which are designed to Apple's Made for iOS (MFI) specification. Currently you can only connect to the first exported service name on the peripheral. Therefore you can use the BluetoothClient to connect to a single function device like a thermal printer but not any arbitrary service running on a device or another platform.
+* iOS only supports Bluetooth Classic devices which are designed to Apple's Made for iOS ([MFi](https://mfi.apple.com/)) specification. Currently you can only connect to the first exported service name on the peripheral. Therefore you can use the BluetoothClient to connect to a single function device like a thermal printer but not any arbitrary service running on a device or another platform.
