@@ -51,6 +51,14 @@ If targeting devices prior to iOS 13 you must also add:-
 ```
 See the [Apple documentation](https://developer.apple.com/documentation/bundleresources/information_property_list/nsbluetoothalwaysusagedescription) for more details.
 
+## macOS
+
+For Bluetooth LE you must add a description to be displayed to the user when Bluetooth functionality is requested. Add the following to your Info.plist:-
+```
+<key>NSBluetoothAlwaysUsageDescription</key>
+<string>This app requires Bluetooth to demonstrate the Bluetooth LE APIs</string>
+```
+
 ## Windows (UWP)
 
 Check the Bluetooth capability from the Package.appxmanifest editor or add directly to the raw file like so
