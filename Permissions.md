@@ -12,7 +12,7 @@ When targetting Android SDK 31 and above you can select the required permissions
          If your app doesn't use Bluetooth scan results to derive physical
          location information, you can strongly assert that your app
          doesn't derive physical location. -->
-    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation" />
 
     <!-- Needed only if your app makes the device discoverable to Bluetooth
          devices. -->
