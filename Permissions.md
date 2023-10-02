@@ -22,7 +22,7 @@ When targetting Android SDK 31 and above you can select the required permissions
          devices. -->
     <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
 
-    <!-- Needed only if your app uses Bluetooth scan results to derive physical location. -->
+    <!-- Needed only on SDK 31 and above if your app uses Bluetooth scan results to derive physical location. -->
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 ```
 
