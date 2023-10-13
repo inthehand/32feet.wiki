@@ -68,7 +68,7 @@ Check the Bluetooth capability from the Package.appxmanifest editor or add direc
    <Capability Name="Bluetooth"/>
 </Capabilities>
 ```
-For desktop apps, including WinUI, the app has full trust and the capability does not need to be set.
+For desktop apps, including WinUI 3, WPF, WinForms etc, the app has full trust and the capability does not need to be set.
 
 ## Runtime Permissions Requests
 
@@ -76,11 +76,16 @@ When the platform requires a runtime request - to prompt the user for permission
 
 ### Xamarin Forms
 
-Use Xamarin.Essentials and the Permissions class. See the [Xamarin Essentials documentation](https://docs.microsoft.com/en-us/xamarin/essentials/permissions) for more details.
+Use Xamarin.Essentials and the Permissions class. [InTheHand.Bluetooth.Permissions](https://www.nuget.org/packages/InTheHand.Bluetooth.Permissions) provides a plug-in permission for Bluetooth. See the [Xamarin Essentials documentation](https://docs.microsoft.com/en-us/xamarin/essentials/permissions) for more details.
+
+```
+PermissionStatus status = await Permissions.RequestAsync<InTheHand.Bluetooth.Permissions.Bluetooth>();
+```
 
 ### .NET MAUI
 
-Similarly .NET MAUI contains an infrastructure for permissions, but this must be extended for Bluetooth. See the [.NET MAUI Permissions documentation](https://docs.microsoft.com/en-us/dotnet/maui/platform-integration/appmodel/permissions) for more details.
+Similarly .NET MAUI contains an infrastructure for permissions, but prior to .NET 8.0 this requires a third-party extension. [InTheHand.Bluetooth.Permissions](https://www.nuget.org/packages/InTheHand.Bluetooth.Permissions) provides a plug-in permission for Bluetooth. See the [.NET MAUI Permissions documentation](https://docs.microsoft.com/en-us/dotnet/maui/platform-integration/appmodel/permissions) for more details.
 
-An example implementation for Android which supports the different requirements across multiple Android versions can be found here
-[MAUI Bluetooth Permissions.Android.cs](https://gist.github.com/salarcode/da8ad2b993e67c602db88a62259d0456)
+```
+PermissionStatus status = await Permissions.RequestAsync<InTheHand.Bluetooth.Permissions.Bluetooth>();
+```
