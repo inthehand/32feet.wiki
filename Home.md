@@ -1,5 +1,5 @@
 # 32feet.NET - User's Guide / Tutorial / Examples
-Version 4.0.34, January 2023
+Version 4.1.40, December 2023
 
 * [Class Library documentation](http://inthehand.github.io)
 * [Old Home Page](Legacy-Home)
@@ -54,16 +54,17 @@ Platforms which use a sandbox may require permissions to be defined in the app m
 
 | Feature             | Windows | Android | iOS     | tvOS | watchOS | macOS   | Linux   | Tizen |
 |---------------------|---------|---------|---------|------|---------|---------|---------|-------|
-| RFComm Client       | Yes     | Yes     | Yes*    |      |         | Planned | Planned |       |
-| RFComm Server       | Yes     | Yes     |         |      |         |         | Planned |       |
+| RFComm Client       | Yes     | Yes     | Yes*    |      |         | Planned | Yes**   |       |
+| RFComm Server       | Yes     | Yes     |         |      |         |         | Yes**   |       |
 | Discovery           | Yes     | Yes     |         |      |         | Planned | Planned |       |
 | Discovery Picker    | Yes     | Yes     | Yes*    |      |         | Planned |         |       |
 | Bluetooth LE Picker | Yes     | Yes     | Yes     |      |         |         |         |       |
 | Gatt Client         | Yes     | Yes     | Yes     | Yes  | Yes     | Yes     |         |       |
 | Gatt Server         | Planned | Planned | Planned |      |         | Planned |         |       |
-| Obex Client         | Yes     |         |         |      |         | Planned |         |       |
-| Obex Server         |         |         |         |      |         |         |         |       |
+| Obex Client         | Yes     | Planned |         |      |         | Planned | Planned |       |
+| Obex Server         |         | Planned |         |      |         |         | Planned |       |
 | IrDA Client         | Yes     |         |         |      |         |         |         |       |
 | IrDA Server         | Yes     |         |         |      |         |         |         |       |
 
 * iOS only supports Bluetooth Classic devices which are designed to Apple's Made for iOS ([MFi](https://mfi.apple.com/)) specification. Currently you can only connect to the first exported service name on the peripheral. Therefore you can use the BluetoothClient to connect to a single function device like a thermal printer but not any arbitrary service running on a device or another platform.
+** Linux doesn't currently have SDP functionality so you can only connect to a known channel number.
