@@ -1,5 +1,5 @@
 # 32feet.NET - User's Guide / Tutorial / Examples
-Version 4.1.40, December 2023
+Version 4.2.1, May 2025
 
 * [Class Library documentation](http://inthehand.github.io)
 * [Old Home Page](Legacy-Home)
@@ -56,7 +56,7 @@ Platforms which use a sandbox may require permissions to be defined in the app m
 |---------------------|---------|---------|---------|------|---------|---------|---------|-------|
 | RFComm Client       | Yes     | Yes     | Yes*    |      |         | Planned | Yes**   |       |
 | RFComm Server       | Yes     | Yes     |         |      |         |         | Yes**   |       |
-| Discovery           | Yes     | Yes     |         |      |         | Planned | Planned |       |
+| Discovery           | Yes     | Yes     |         |      |         | Planned | Yes     |       |
 | Discovery Picker    | Yes     | Yes     | Yes*    |      |         | Planned |         |       |
 | Bluetooth LE Picker | Yes     | Yes     | Yes     |      |         |         |         |       |
 | Gatt Client         | Yes     | Yes     | Yes     | Yes  | Yes     | Yes     |         |       |
