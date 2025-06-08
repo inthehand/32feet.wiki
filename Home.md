@@ -42,6 +42,10 @@ See a more detailed list of [[Bluetooth LE Services]].
 
 Object Exchange allows an app to send or retrieve files using a standard protocol that is supported by a number of standard Bluetooth devices such as Printers, Cameras etc. The OBEX protocol is a highly compact format inspired by FTP. **InTheHand.Net.Obex** supports object exchange over Bluetooth RfComm, IrDA and TCP/IP.
 
+## NFC
+
+NdefReader allows reading and writing of NDEF NFC tags. This functionality is currently available on Android and iOS.
+
 ## Samples
 
 Samples are migrating to [their own repository here](https://github.com/inthehand/32feet-samples). Additional samples can be found in the [samples folder](https://github.com/inthehand/32feet/tree/main/Samples). There is a very useful [example project for Unity developers](https://github.com/jcs090218/32feet.Unity.Example) created by Jen-Chieh Shen.
@@ -65,6 +69,7 @@ Platforms which use a sandbox may require permissions to be defined in the app m
 | Obex Server         |         | Planned |         |      |         |         | Planned |       |
 | IrDA Client         | Yes     |         |         |      |         |         |         |       |
 | IrDA Server         | Yes     |         |         |      |         |         |         |       |
-
+| NFC Reading         | Planned | Yes     | Yes     |      |         |         |         |       |
+| NFC Writing         |         | Yes     | Yes     |      |         |         |         |       |
 * iOS only supports Bluetooth Classic devices which are designed to Apple's Made for iOS ([MFi](https://mfi.apple.com/)) specification. Currently you can only connect to the first exported service name on the peripheral. Therefore you can use the BluetoothClient to connect to a single function device like a thermal printer but not any arbitrary service running on a device or another platform.
 ** Linux doesn't currently have SDP functionality so you can only connect to a known channel number.
